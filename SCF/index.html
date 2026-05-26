@@ -1,0 +1,170 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>She Can Foundation</title>
+
+  <!-- CSS FILE -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+
+    <div class="logo">She Can Foundation</div>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#quotes">Quotes</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="dark-btn" onclick="toggleDarkMode()">
+      Dark Mode
+    </button>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+
+      <h1>
+        Empowering <span>Women</span><br>
+        Inspiring Change
+      </h1>
+
+      <p>
+        She Can Foundation is dedicated to empowering women through
+        education, awareness, leadership, and equal opportunities.
+        Together, we believe every woman deserves the confidence,
+        support, and freedom to achieve her dreams.
+      </p>
+
+      <!-- LEARN MORE BUTTON -->
+      <a href="#about" class="hero-btn">
+        Learn More
+      </a>
+
+    </div>
+
+    <!-- IMAGE -->
+    <div class="hero-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop"
+        alt="Women Empowerment"
+      >
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+
+    <h2>About Us</h2>
+
+    <div class="about-card">
+
+      <p>
+        She Can Foundation is a non-governmental organization focused on
+        supporting women and young girls by creating opportunities for
+        education, leadership, skill development, and social awareness.
+        The foundation believes that empowering women creates stronger
+        communities and a brighter future for everyone.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- QUOTES SECTION -->
+  <section class="quotes" id="quotes">
+
+    <h2>Inspirational Quotes</h2>
+
+    <div class="quote-container">
+
+      <div class="quote-card">
+        <p>
+          “There is no limit to what we, as women, can accomplish.”
+        </p>
+        <h4>- Michelle Obama</h4>
+      </div>
+
+      <div class="quote-card">
+        <p>
+          “A strong woman looks a challenge in the eye and gives it a wink.”
+        </p>
+        <h4>- Gina Carey</h4>
+      </div>
+
+      <div class="quote-card">
+        <p>
+          “Empowered women empower women.”
+        </p>
+        <h4>- Unknown</h4>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+
+      <p>Email: shecanfoundation@gmail.com</p>
+      <p>Instagram: @shecanfoundation.ngo</p>
+      <p>LinkedIn: She Can Foundation</p>
+
+      <a
+        href="https://www.linkedin.com/company/shecanfoundation/"
+        target="_blank"
+        class="contact-btn"
+      >
+        Visit LinkedIn
+      </a>
+       <a href="https://shecanfoundation.org/" target="_blank" class="contact-btn">
+        Visit Official Website
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <p>
+      © 2026 She Can Foundation | Designed with ❤️
+    </p>
+
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    function toggleDarkMode(){
+      document.body.classList.toggle("dark");
+    }
+
+  </script>
+
+</body>
+</html>
